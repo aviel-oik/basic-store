@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+.app{
+    margin: 2%;
+}
+
 body{
     background-color: brown;
 }
@@ -12,7 +16,6 @@ body{
     display: flex;
     border: 1px solid black;
     border-radius: 15px;
-    margin: 4%;
     padding: 2%;
     align-items: center;
 }
@@ -31,4 +34,21 @@ body{
     padding: 4%;
     border-radius: 20px;
     border: none;
+}
+
+.second-title{
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 4%;
+}
+
+.card{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 4%;
 }

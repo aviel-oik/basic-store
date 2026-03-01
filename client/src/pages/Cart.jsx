@@ -5,7 +5,7 @@ function Cart() {
   return (
     <div>
       <Header />
-      <div>cart</div>
+      <h2 className="second-title">Cart: </h2>
     </div>
   )
 }
