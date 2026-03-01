@@ -20,9 +20,15 @@ function Cards() {
     <div className="cards">
         {products.map((product) => (
             <div className="card" key={product.id}>
+                <p>{product.image}</p>
+                <p>{product.category}</p>
                 <h3>{product.name}</h3>
+                <p>{product.description}</p>
                 <p>{product.price}</p>
-                <button className='btn'>Add to cart</button>
+                <div className="card-cart">
+                    <p>in/not</p>
+                    <button className='btn'>Add to cart</button>
+                </div>
             </div>
         ))}
     </div>

@@ -48,7 +48,10 @@ body{
 }
 
 .card{
+    height: 100vh;
     border: 1px solid black;
     border-radius: 5px;
     padding: 4%;
+    display: grid;
+    gap: 0.2%;
 }
