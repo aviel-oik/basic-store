@@ -9,10 +9,11 @@
 }
 
 body{
-    background-color: brown;
+    background-color: rgb(255, 216, 216);
 }
 
 .header{
+    background-color: white;
     display: flex;
     border: 1px solid black;
     border-radius: 15px;
@@ -48,6 +49,7 @@ body{
 }
 
 .card{
+    background-color: white;
     height: 100vh;
     border: 1px solid black;
     border-radius: 5px;
